@@ -107,7 +107,7 @@ CARACTERÍSTICAS
 
 | Section | Recommended Answer |
 |---|---|
-| **Privacy Policy** | Host `docs/privacy-policy.html` (e.g. via GitHub Pages or your own site) and paste the HTTPS URL |
+| **Privacy Policy** | Push `PRIVACY_POLICY.md` to GitHub and paste the raw URL, e.g. `https://raw.githubusercontent.com/pijamarda/adivinup/refs/heads/main/PRIVACY_POLICY.md` |
 | **App Access** | All functionality is available without special access (no login required) |
 | **Ads** | No, my app does not contain ads |
 | **Content Rating (IARC)** | Game (Party/Trivia) → No violence, no sexual content, no profanity, no gambling, no user-to-user online interaction → typically rates **Everyone / PEGI 3** |
