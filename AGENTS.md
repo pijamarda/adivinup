@@ -17,5 +17,5 @@ This repository uses **OpenSpec** (`openspec/`, schema `spec-driven`) as the sou
 - **Deploying to a Connected Device:**
   ```powershell
   adb install -r app\build\outputs\apk\debug\app-debug.apk
-  adb shell am start -n com.adivinup.app/.MainActivity
+  adb shell am start -n com.zeneke.adivinup/com.adivinup.app.MainActivity
   ```

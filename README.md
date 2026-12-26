@@ -30,6 +30,10 @@ Workflow for new features:
 # Run unit tests and assemble the debug APK
 .\gradlew.bat testDebugUnitTest assembleDebug
 
+# Build the signed Google Play release Android App Bundle (.aab)
+# (requires local git-ignored keystore.properties — see keystore.properties.example)
+.\gradlew.bat bundleRelease
+
 # Start the Android emulator
 android emulator start medium_phone
 
@@ -40,4 +44,4 @@ android run
 ## Testing on a Physical Android Phone
 1. On your phone, enable **Developer Options** and turn on **USB Debugging** (or **Wireless Debugging**).
 2. Connect via USB (or `adb connect <ip>:<port>`) and accept the debugging prompt.
-3. Verify the device with `adb devices`, then deploy with `android run` (or `adb install -r app\build\outputs\apk\debug\app-debug.apk`).
+3. Verify the device with `adb devices`, then deploy with `android run` (or `adb install -r app\build\outputs\apk\debug\app-debug.apk` and `adb shell am start -n com.zeneke.adivinup/com.adivinup.app.MainActivity`).

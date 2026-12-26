@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-3"
+        android:translateY="0.6">
+        <!-- Card Outline -->
+        <path
+            android:pathData="M42.5,34 h23 a6,6 0 0 1 6,6 v28 a6,6 0 0 1 -6,6 h-23 a6,6 0 0 1 -6,-6 v-28 a6,6 0 0 1 6,-6 z"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="3.2" />
+
+        <!-- Upward Tilt Chevron -->
+        <path
+            android:pathData="M48,43.8 L54,39 L60,43.8"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="2.8" />
+
+        <!-- Question Mark Curve -->
+        <path
+            android:pathData="M48.2,52.2 C48.2,48.6 51,46.4 54.4,46.4 C57.8,46.4 60.4,48.5 60.4,51.5 C60.4,54.2 58.6,55.5 56.3,56.8 C54.7,57.7 54,58.6 54,60.8"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="4.0" />
+
+        <!-- Question Mark Dot -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M54,67.2m-2.7,0a2.7,2.7 0,1 1,5.4 0a2.7,2.7 0,1 1,-5.4 0" />
+    </group>
+</vector>
