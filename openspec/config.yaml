@@ -1,0 +1,22 @@
+schema: spec-driven
+skillsScope: project
+
+context: |
+  - All user-facing UI text and word decks MUST maintain full English (EN) and Spanish (ES) parity with instant in-app switching.
+  - All new features and behavioral changes MUST be proposed, designed, and tracked via OpenSpec changes before implementation, and archived into openspec/specs/ once complete.
+  - Forehead gameplay features MUST support both real device tilt controls (gravity Z-axis, landscape-independent) and on-screen tap fallback controls for emulator testing.
+
+rules:
+  proposal:
+    - State clearly what is in scope and out of scope.
+    - Note any impact on English/Spanish localization or physical-device sensor behavior.
+  tasks:
+    - Include unit tests for pure logic (ViewModel, tilt state machine, deck data) and a debug build verification step.
+
+operations:
+  apply:
+    guidance:
+      - Run unit tests and assemble the debug APK (`./gradlew testDebugUnitTest assembleDebug`) before finishing implementation.
+  archive:
+    guidance:
+      - Run `openspec validate --specs` after syncing to confirm all main specs are valid.
